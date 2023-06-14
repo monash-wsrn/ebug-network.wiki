@@ -145,7 +145,7 @@ crw-rw---- 1 root video 81, 12 Mar 20 14:33 /dev/video23
 crw-rw---- 1 root video 81, 10 Mar 20 14:33 /dev/video31
 </pre>
 
-=== v4l2-ctl -d /dev/video11 -D ===
+=== <code>v4l2-ctl -d /dev/video11 -D</code> ===
 <pre>
 Driver Info:
 	Driver name      : bcm2835-codec
