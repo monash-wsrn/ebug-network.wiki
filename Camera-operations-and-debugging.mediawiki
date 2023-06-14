@@ -1,5 +1,8 @@
 == The <code>/boot/firmware/config.txt</code> file ==
-See [https://www.raspberrypi.com/documentation/computers/config_txt.html here] for information about the <code>config.txt</code> file. 
+
+See [https://www.raspberrypi.com/documentation/computers/config_txt.html here] for information about the <code>config.txt</code> file. To find out what each device is, you can run this (and change the number in video0 to video1, etc):
+<code>cat /sys/class/video4linux/video0/name</code>
+
 <pre>
 [all]
 #dtoverlay=vc4-kms-v3d
