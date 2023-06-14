@@ -1,5 +1,5 @@
 This command gives us camera information: <code>sudo v4l2-ctl -d /dev/video11 -D</code>. 
-<code>
+<pre>
 Driver Info:
 	Driver name      : bcm2835-codec
 	Card type        : bcm2835-codec-isp
@@ -32,4 +32,4 @@ Entity Info:
 	Pad 0x0100001e   : 0: Source
 	  Link 0x02000024: to remote pad 0x1000020 of entity 'bcm2835-codec-isp-proc' (Video Scaler): Data, Enabled, Immutable
 
-</code>
+</pre>
