@@ -1,4 +1,21 @@
-This command gives us camera information  <code>sudo v4l2-ctl -d /dev/video11 -D</code>. (here I have the wide-angle camera connected to the R-Pi camera connector) 
+== Wide-angle camera connected to the R-Pi camera connector ==
+<code>ls -al /dev/video*</code> output:
+<pre>
+crw-rw---- 1 root video 81,  0 Mar 20 14:33 /dev/video10
+crw-rw---- 1 root video 81,  2 Mar 20 14:33 /dev/video11
+crw-rw---- 1 root video 81,  4 Mar 20 14:33 /dev/video12
+crw-rw---- 1 root video 81,  1 Mar 20 14:33 /dev/video13
+crw-rw---- 1 root video 81,  3 Mar 20 14:33 /dev/video14
+crw-rw---- 1 root video 81,  6 Mar 20 14:33 /dev/video15
+crw-rw---- 1 root video 81,  7 Mar 20 14:33 /dev/video16
+crw-rw---- 1 root video 81,  5 Mar 20 14:33 /dev/video18
+crw-rw---- 1 root video 81,  8 Mar 20 14:33 /dev/video20
+crw-rw---- 1 root video 81, 10 Mar 20 14:33 /dev/video21
+crw-rw---- 1 root video 81, 11 Mar 20 14:33 /dev/video22
+crw-rw---- 1 root video 81, 12 Mar 20 14:33 /dev/video23
+crw-rw---- 1 root video 81,  9 Mar 20 14:33 /dev/video31
+</pre>
+This command gives us camera information  <code>sudo v4l2-ctl -d /dev/video11 -D</code>. 
 <pre>
 Driver Info:
 	Driver name      : bcm2835-codec
