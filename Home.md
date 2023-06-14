@@ -1,1 +1,2 @@
-Welcome to the ebug2024 wiki!
+# ebug2024... cooperative robotics testbed
+
