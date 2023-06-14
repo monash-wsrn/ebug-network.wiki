@@ -54,7 +54,7 @@ gpu_mem=128
 </pre>
 
 == Raspberry Pi camera V2.1 connected ==
-=== List all devices: v4l2-ctl --list-devices ===
+=== List all devices: <code>v4l2-ctl --list-devices</code> ===
 <pre>
 bcm2835-codec-decode (platform:bcm2835-codec):
 	/dev/video10
