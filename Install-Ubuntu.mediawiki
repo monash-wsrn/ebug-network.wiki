@@ -1,0 +1,9 @@
+== Installation of Ubuntu Operating System ==
+
+First, you need to download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Afterwards, you are ready to install the operating system. You can use either of the following methods (download page is [here](https://ubuntu.com/download/raspberry-pi):
+
+Make sure your raspi and laptop uses the same timezone and time (also make sure that they are synced), a lot of pain will be endured if this is not done propely check with the command
+
+timedatectl
+
+https://ubuntu.com/download/raspberry-pi
