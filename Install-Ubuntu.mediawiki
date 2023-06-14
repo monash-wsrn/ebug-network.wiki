@@ -1,9 +1,6 @@
 == Installation of Ubuntu Operating System ==
 
-First, you need to download and install [https://www.raspberrypi.com/software/ Raspberry Pi Imager] on your computer. Afterwards, you are ready to install the operating system. You can use either of the following methods (download page is [here](https://ubuntu.com/download/raspberry-pi):
+First, you need to download and install [https://www.raspberrypi.com/software/ Raspberry Pi Imager] on your computer. This tool will allow you to create a bootable Raspberry Pi SD card. Then download the server edition of Ubuntu 22.04 from [https://ubuntu.com/download/raspberry-pi here].
 
-Make sure your raspi and laptop uses the same timezone and time (also make sure that they are synced), a lot of pain will be endured if this is not done propely check with the command
+Make sure your Raspberry Pi and computer uses the same timezone and time (also make sure that they are synced), a lot of pain will be endured if this is not done properly. You can check the timezone information and time with the command <code>timedatectl</code>.
 
-timedatectl
-
-https://ubuntu.com/download/raspberry-pi
