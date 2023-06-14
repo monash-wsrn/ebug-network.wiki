@@ -1,5 +1,4 @@
 == Wide-angle camera connected to the R-Pi camera connector ==
-
 <code>ls -al /dev/video*</code> output:
 <pre>
 crw-rw---- 1 root video 81,  0 Mar 20 14:33 /dev/video10
