@@ -43,6 +43,41 @@ crw-rw---- 1 root video 81, 12 Mar 20 14:33 /dev/video23
 crw-rw---- 1 root video 81, 10 Mar 20 14:33 /dev/video31
 </pre>
 
+=== v4l2-ctl -d /dev/video11 -D ===
+<pre>
+Driver Info:
+	Driver name      : bcm2835-codec
+	Card type        : bcm2835-codec-encode
+	Bus info         : platform:bcm2835-codec
+	Driver version   : 5.15.98
+	Capabilities     : 0x84204000
+		Video Memory-to-Memory Multiplanar
+		Streaming
+		Extended Pix Format
+		Device Capabilities
+	Device Caps      : 0x04204000
+		Video Memory-to-Memory Multiplanar
+		Streaming
+		Extended Pix Format
+Media Driver Info:
+	Driver name      : bcm2835-codec
+	Model            : bcm2835-codec
+	Serial           : 0000
+	Bus info         : platform:bcm2835-codec
+	Media version    : 5.15.98
+	Hardware revision: 0x00000001 (1)
+	Driver version   : 5.15.98
+Interface Info:
+	ID               : 0x0300001a
+	Type             : V4L Video
+Entity Info:
+	ID               : 0x0000000f (15)
+	Name             : bcm2835-codec-encode-source
+	Function         : V4L2 I/O
+	Pad 0x01000010   : 0: Source
+	  Link 0x02000016: to remote pad 0x1000012 of entity 'bcm2835-codec-encode-proc' (Video Encoder): Data, Enabled, Immutable
+</pre>
+
 == Wide-angle camera connected to the R-Pi camera connector ==
 === List all devices: <code>v4l2-ctl --list-devices</code> ===
 <pre>
