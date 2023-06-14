@@ -1,4 +1,4 @@
-This command gives us camera information: <code>sudo v4l2-ctl -d /dev/video11 -D</code>. 
+This command gives us camera information  <code>sudo v4l2-ctl -d /dev/video11 -D</code>. (here I have the wide-angle camera connected to the R-Pi camera connector) 
 <pre>
 Driver Info:
 	Driver name      : bcm2835-codec
