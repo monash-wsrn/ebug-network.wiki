@@ -59,5 +59,4 @@ gpu_mem=128
 == Some Useful Commands ==
 * List all devices: <code>v4l2-ctl --list-devices</code> 
 * Show driver information: <code>v4l2-ctl -d /dev/video0 -D</code> 
-* To find out what each device is, you can run this (change the number in video0 to video1, etc):
-<code>cat /sys/class/video4linux/video0/name</code>
+* To find out what each device is, you can run this (change the number in video0 to video1, etc): <code>cat /sys/class/video4linux/video0/name</code>
