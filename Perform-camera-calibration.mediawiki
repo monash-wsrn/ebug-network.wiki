@@ -1,0 +1,1 @@
+* [Camera operations and debugging]
