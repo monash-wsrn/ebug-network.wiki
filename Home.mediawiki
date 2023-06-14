@@ -1,7 +1,9 @@
-# ebug2024... cooperative robotics testbed
-(These pages are quite random at the moment, we will organize them properly as we make progress)
+== ebug2024... cooperative robotics testbed
+(Note: These pages are quite random at the moment, we will organize them properly as we make progress)
 
-* [[Raspberry Pi installation notes]]
+=== Robot Hardware and Software
+* [[Raspberry Pi Software Installation]] (Ubuntu 22.04 and ROS 2 Humble Hawksbill)
+* 
 
-# Useful Links
-* https://www.mediawiki.org/wiki/Cheatsheet
+=== Useful Links
+* [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki Cheat Sheet]
