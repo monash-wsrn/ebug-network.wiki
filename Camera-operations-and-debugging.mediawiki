@@ -1,4 +1,5 @@
 == The <code>/boot/firmware/config.txt</code> file ==
+See [https://www.raspberrypi.com/documentation/computers/config_txt.html here] for information about the <code>config.txt</code> file. 
 <pre>
 [all]
 #dtoverlay=vc4-kms-v3d
