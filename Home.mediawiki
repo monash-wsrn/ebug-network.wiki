@@ -1,7 +1,7 @@
-== ebug2024... cooperative robotics testbed
+== ebug2024... cooperative robotics testbed ==
 (Note: These pages are quite random at the moment, we will organize them properly as we make progress)
 
-=== Robot Hardware and Software Preparation Stages
+=== Robot Hardware and Software Preparation Stages ===
 
 * [[Assemble the robot chassis]], attach the Raspberry PI board and the battery hat 
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
@@ -9,5 +9,5 @@
 * [[Perform camera calibration]]
 * [[Set up aprilTag localization]]
 
-=== Useful Links
+=== Useful Links ===
 * [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki Cheat Sheet]
