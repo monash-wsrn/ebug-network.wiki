@@ -1,4 +1,4 @@
-=== The <code>/boot/firmware/config.txt</code> file
+=== The <code>/boot/firmware/config.txt</code> file ===
 <pre>
 [all]
 #dtoverlay=vc4-kms-v3d
