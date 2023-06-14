@@ -80,7 +80,26 @@ mmal service 16.1 (platform:bcm2835-v4l2-0):
 	/dev/video0
 </pre>
 ===  <code>v4l2-ctl -d /dev/video0 -D</code> ===
-
+<pre>
+Driver Info:
+	Driver name      : bm2835 mmal
+	Card type        : mmal service 16.1
+	Bus info         : platform:bcm2835-v4l2-0
+	Driver version   : 5.15.98
+	Capabilities     : 0x85200005
+		Video Capture
+		Video Overlay
+		Read/Write
+		Streaming
+		Extended Pix Format
+		Device Capabilities
+	Device Caps      : 0x05200005
+		Video Capture
+		Video Overlay
+		Read/Write
+		Streaming
+		Extended Pix Format
+</pre>
 == No cameras connected ==
 === List all devices: <code>v4l2-ctl --list-devices</code> ===
 <pre>
@@ -160,9 +179,6 @@ Entity Info:
 	Pad 0x01000010   : 0: Source
 	  Link 0x02000016: to remote pad 0x1000012 of entity 'bcm2835-codec-encode-proc' (Video Encoder): Data, Enabled, Immutable
 </pre>
-
-== Raspberry Pi Camera V2.1 connected 
-
 
 == Wide-angle camera connected to the R-Pi camera connector ==
 === List all devices: <code>v4l2-ctl --list-devices</code> ===
