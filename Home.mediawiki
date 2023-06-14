@@ -3,3 +3,5 @@
 
 * [[Raspberry Pi installation notes]]
 
+# Useful Links
+* https://www.mediawiki.org/wiki/Cheatsheet
