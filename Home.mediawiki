@@ -9,5 +9,8 @@
 * [[Perform camera calibration]]
 * [[Set up aprilTag localization]]
 
+=== Notes ===
+* [[Some useful ROS commands]]
+
 === Useful Links ===
 * [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help pages]
