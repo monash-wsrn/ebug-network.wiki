@@ -1,28 +1,14 @@
+### Commands ####
+
+* Before doing anything with ROS: `source /opt/ros/humble/setup.bash`
+* Build packages: `colcon build --packages-select {package_name}`
+* Add built packages to path and library paths: `. install/setup.bash`
+* Check for services available: `ros2 service list`
+* Calling services: `ros2 service call {sevice_name} {service}`
+* Check service type: `ros2 service type {service_name}`
+* Check rate of topic received: `ros2 topic hz {topic_name}`
 
 
-source /opt/ros/humble/setup.bash
-
-## build packages
-colcon build --packages-select {package_name}
-
-## add builded packages to path and library paths.
-. install/setup.bash
-
-
-## check for services available
-ros2 service list   
-
-## calling services
-ros2 service call {sevice_name} {service}
-
-## check service type
-ros2 service type {service_name}
-
-## check rate of topic received
-ros2 topic hz {topic_name}
-
-
-####
 Random fixes
 #####
 
