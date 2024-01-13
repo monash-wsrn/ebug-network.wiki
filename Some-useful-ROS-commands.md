@@ -10,7 +10,7 @@
 
 ### Random fixes ###
 
-`pip install setuptools==58.2.0  # for setuptools issue`
+* `pip install setuptools==58.2.0  # for setuptools issue`
 
 ### Specific cases of ros2 usb_cam driver ###
 
