@@ -8,6 +8,7 @@
 
 === Notes ===
 * [[Some useful ROS commands]]
+* A list of [[ROS resources]]
 
 === Useful Links ===
 * [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help pages]
