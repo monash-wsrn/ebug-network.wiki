@@ -1,3 +1,7 @@
+---
+no_toc: true
+---
+
 === Hardware and Software Preparation ===
 ==== on Romi-Raspberry Pi Mobile Robot ====
 * [https://www.pololu.com/docs/0J68/4 Assemble the robot chassis] and attach the Raspberry PI board
