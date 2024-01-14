@@ -1,3 +1,52 @@
+## Installation of Ubuntu/Linux Operating System on Raspberry PI (R-Pi)
+
+1 Prepare the SD card (you will need an SD card reader)
+  1 Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/). 
+  2 Download Ubuntu 22.04 server image (the download page is [here](https://ubuntu.com/download/raspberry-pi)
+  3 Imager "advanced options" help to setup wifi connection. if you set the hostname, username and password, and your WiFi router supports DHCP you can login through "slogin XXX.local" command (XXX being the hostname).
+  2 Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager
+2 Remove the SD card and insert into your R-Pi, time for booting the R-Pi.
+3 to connect to the freshly booted R-Pi, follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will improve this issue (see below).  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
+
+### WiFi Issues
+
+Side notes: eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android device, personal hotspot is configured to connect to mobile data **only** and to share wifi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone)
+
+Possible new solution suggested by Kelvin: wicd curses
+
+### Configuring R-Pi
+
+1 Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), **a lot of pain** will be endured if this is not done properly. Check with the command
+
+```
+timedatectl
+```
+
+
+Run
+```
+sudo apt update
+sudo apt upgrade
+```
+* You are ready for ROS installation
+
+
+If there is ECDSA key problem with ssh, solve by
+```
+ssh-keygen -R {ip_address of rpi}
+```
+
+### Update the firmware of the raspi
+```
+sudo rpi-eeprom-update
+```
+
+## Installation of the Additional Packages (this apply to both raspi and remote nodes(ie. laptop)) 
+
+Install all of the packages listed below
+
+
+
 == Installation of Ubuntu Operating System ==
 
 First, you need to download and install [https://www.raspberrypi.com/software/ Raspberry Pi Imager] on your computer. This tool will allow you to create a bootable Raspberry Pi SD card. Then download the server edition of Ubuntu 22.04 from [https://ubuntu.com/download/raspberry-pi here].
