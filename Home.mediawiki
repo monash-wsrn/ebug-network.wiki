@@ -1,6 +1,4 @@
----
-no_toc: true
----
+__NOTOC__
 
 === Hardware and Software Preparation ===
 ==== on Romi-Raspberry Pi Mobile Robot ====
