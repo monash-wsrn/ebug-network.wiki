@@ -17,6 +17,6 @@ We assume your control computer is a Linux machine running Ubuntu 22.04.
 
 === Useful Links ===
 * [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help pages]
-
+* [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki cheat sheet]
 
 
