@@ -1,24 +1,22 @@
-# Notes
-This package uses 
+We use the following: 
 1. [apriltag](https://github.com/AprilRobotics/apriltag)
 2. [apriltag_msgs](https://github.com/christianrauch/apriltag_msgs)
 3. [apriltag_ros](https://github.com/christianrauch/apriltag_ros)
-
 Please fetch the latest update if necessary
 
-# Setup apriltag_localization package
+## Setup apriltag_localization package
 
-## In both PC and raspi end
+### In both PC and raspi end
 
-## clone this repository (ignore this step if previously done)
+### clone this repository (ignore this step if previously done)
 git clone https://github.com/MonashRobotics/networked_robotics.git
 
-## assign ID to the robot (raspi end)
+### assign ID to the robot (raspi end)
 Go to ros2_localization/src/localization/launch/raspi_nodes.launch.py and edit the global variable ROBOT_ID as string
 
-## Setup the camera and apriltags frames
+### Setup the camera and apriltags frames
 
-### important notes
+## important notes
 Please refer to http://willshw.me/2018/04/27/apriltag2-ros-frame.html for the correct frame orientation and don't get 
 confused by the official documentation
 
@@ -26,10 +24,10 @@ Tag size documentation can be found:
 1. https://github.com/AprilRobotics/apriltag/wiki/AprilTag-User-Guide
 2. https://doc.rc-visard.com/latest/en/tagdetect.html
 
-### raspi end 
+## raspi end 
 Go to ros2_localization/src/localization/launch/raspi_nodes.launch.py and edit the camera pose in respect to the centre of the robot
 
-### remote end
+## remote end
 Go to ros2_localization/src/localization/launch/remote_nodes.launch.py and edit the apriltag frame respectively
 
 
@@ -37,7 +35,7 @@ Go to ros2_localization/src/localization/launch/remote_nodes.launch.py and edit 
 Go to ros2_localization/src/localization/config/aprilTag.yaml and edit the tag size and tag families accordingly
 
 
-## build the package (both end)
+## build the package (both ends)
 Run 
 ```
 source /opt/ros/humble/setup.bash
