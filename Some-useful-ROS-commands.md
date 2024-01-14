@@ -1,6 +1,8 @@
+### First Thing ###
+* Before doing anything with ROS: `source /opt/ros/humble/setup.bash`
+
 ### Commands ####
 
-* Before doing anything with ROS: `source /opt/ros/humble/setup.bash`
 * Build packages: `colcon build --packages-select {package_name}`
 * Add built packages to path and library paths: `. install/setup.bash`
 * Check for services available: `ros2 service list`
