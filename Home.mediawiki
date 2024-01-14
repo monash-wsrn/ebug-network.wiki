@@ -1,6 +1,3 @@
-== ebug2024... cooperative robotics testbed ==
-(Note: These pages are quite random at the moment, we will organize them properly as we make progress)
-
 === Robot Hardware and Software Preparation Stages ===
 
 * [[Assemble the robot chassis]], attach the Raspberry PI board and the battery hat 
