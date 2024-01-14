@@ -1,10 +1,10 @@
-== Installation of Ubuntu/Linux Operating System on Raspberry PI (R-Pi) ==
+== Installation of Ubuntu/Linux Operating System on a Raspberry Pi (R-Pi) ==
 
-1 Prepare the SD card (you will need an SD card reader)
-  1 Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/). 
-  2 Download Ubuntu 22.04 server image (the download page is [here](https://ubuntu.com/download/raspberry-pi)
-  3 Imager "advanced options" help to setup wifi connection. if you set the hostname, username and password, and your WiFi router supports DHCP you can login through "slogin XXX.local" command (XXX being the hostname).
-  2 Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager
+# Prepare the SD card (you will need an SD card reader)
+## Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on your PC
+## Download Ubuntu 22.04 server image (the download page is [here](https://ubuntu.com/download/raspberry-pi)
+## Imager "advanced options" help to setup wifi connection. if you set the hostname, username and password, and your WiFi router supports DHCP you can login through "slogin XXX.local" command (XXX being the hostname).
+## Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager
 2 Remove the SD card and insert into your R-Pi, time for booting the R-Pi.
 3 to connect to the freshly booted R-Pi, follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will improve this issue (see below).  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
 
