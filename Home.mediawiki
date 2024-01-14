@@ -14,4 +14,4 @@
 
 ---
 
-[https://github.com/monash-wsrn/ebug-network/wiki:ebugnet Wiki home]
+[https://github.com/monash-wsrn/ebug-network/wiki ebugnet Wiki home]
