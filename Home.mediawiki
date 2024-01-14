@@ -11,3 +11,6 @@
 
 === Useful Links ===
 * [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help pages]
+
+---
+[[home][https://github.com/monash-wsrn/ebug-network/wiki]]
