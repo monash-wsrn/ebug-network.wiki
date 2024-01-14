@@ -4,7 +4,7 @@
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill) 
 * [[Perform camera calibration]]
-* [[Set up aprilTag localization]]
+* Follow these for [[aprilTag localization]]
 
 === Notes ===
 * [[Some useful ROS commands]]
