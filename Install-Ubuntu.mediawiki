@@ -5,10 +5,10 @@
 ## Download Ubuntu 22.04 server image (the download page is [here](https://ubuntu.com/download/raspberry-pi)
 ## Imager "advanced options" help to setup wifi connection. if you set the hostname, username and password, and your WiFi router supports DHCP you can login through "slogin XXX.local" command (XXX being the hostname).
 ## Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager
-2 Remove the SD card and insert into your R-Pi, time for booting the R-Pi.
-3 to connect to the freshly booted R-Pi, follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will improve this issue (see below).  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
+# Remove the SD card from the SD card reader and insert into your R-Pi, time for booting the R-Pi.
+# To connect to the freshly booted R-Pi, follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will improve this issue (see below).  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
 
-### WiFi Issues
+=== WiFi Issues ===
 
 Side notes: eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android device, personal hotspot is configured to connect to mobile data **only** and to share wifi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone)
 
