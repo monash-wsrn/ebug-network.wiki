@@ -16,40 +16,22 @@ Kelvin has suggested a possible new solution: wicd curses. We will check this so
 
 == Configuring R-Pi ==
 
-* Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), **a lot of pain** will be endured if this is not done properly. Check with the command
-
-```
-timedatectl
-```
-
-
-Run
+* Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), **a lot of pain** will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. 
+* Update the firmware of the raspi: `sudo rpi-eeprom-update`
+* Run
 ```
 sudo apt update
 sudo apt upgrade
 ```
-* You are ready for ROS installation
-
-
-If there is ECDSA key problem with ssh, solve by
-```
-ssh-keygen -R {ip_address of rpi}
-```
-
-### Update the firmware of the raspi
-```
-sudo rpi-eeprom-update
-```
-
-## Installation of the Additional Packages (this apply to both raspi and remote nodes(ie. laptop)) 
-
-Install all of the packages listed below
+* Install the following packages !!!!add here!!!
+You are now ready for ROS installation.
 
 
 
-== Installation of Ubuntu Operating System ==
 
-First, you need to download and install [https://www.raspberrypi.com/software/ Raspberry Pi Imager] on your computer. This tool will allow you to create a bootable Raspberry Pi SD card. Then download the server edition of Ubuntu 22.04 from [https://ubuntu.com/download/raspberry-pi here].
 
-Make sure your Raspberry Pi and computer uses the same timezone and time (also make sure that they are synced), a lot of pain will be endured if this is not done properly. You can check the timezone information and time with the command <code>timedatectl</code>.
+
+
+
+
 
