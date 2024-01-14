@@ -1,6 +1,6 @@
 === Robot Hardware and Software Preparation Stages ===
 
-* [https://www.pololu.com/docs/0J68/4 Assemble the robot chassis], and attach the Raspberry PI board
+* [https://www.pololu.com/docs/0J68/4 Assemble the robot chassis] and attach the Raspberry PI board
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill) 
 * [[Perform camera calibration]]
