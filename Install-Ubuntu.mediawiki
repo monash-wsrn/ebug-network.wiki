@@ -20,8 +20,8 @@ Kelvin has suggested a possible new solution: wicd curses. We will check this so
 * Update the firmware of the raspi: `sudo rpi-eeprom-update`
 * Run
 ```
-sudo apt update
-sudo apt upgrade
+        sudo apt update
+        sudo apt upgrade
 ```
 * Install the following packages !!!!add here!!!
 You are now ready for ROS installation.
