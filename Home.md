@@ -1,13 +1,13 @@
 ### Hardware and Software Preparation 
 You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts and a Raspberry Pi 4 board (let's call it R-Pi for saving some keystrokes). 
-#### On the Romi-Raspberry Pi Mobile Robot
+##### On the Romi-Raspberry Pi Mobile Robot
 * [Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * Install the [[Romi control board software]].
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04).
 
 Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image). Follow these [[docker image generation]] guidelines.
 
-#### On the Linux PC 
+##### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
 * Install these packages: `git`
 * Install these Python 3 packages: `numpy`, `matplotlib`, `setuptools`, `opencv-python` 
