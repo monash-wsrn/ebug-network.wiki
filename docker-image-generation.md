@@ -1,11 +1,6 @@
 ## Docker Image Generation on the R-Pi
-1. Clone Repository: `git clone https://github.com/monash-wsrn/ebug_network.git`
-
-
-## Download Docker
-```
-sudo apt install docker.io
-```
+1. Clone Repository: ```git clone https://github.com/monash-wsrn/ebug_network.git```
+2. 
 
 ## Build the Docker Image
 ```
