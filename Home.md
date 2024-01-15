@@ -3,20 +3,11 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 ### On the Romi-Raspberry Pi Mobile Robot
 * [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
-* Install these Python 3 packages: numpy, setuptools, opencv-python
 * Install these packages:
 ```
         sudo apt install git
 ``` 
-* [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
-* Install these ROS 2 packages:
-```
-         sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
-         sudo apt-get install ros-humble-robot-localization
-         sudo apt-get install ros-humble-usb-cam
-         sudo apt install python3-colcon-common-extensions
-         sudo apt-get install ros-humble-image-pipeline
-``` 
+* Kelvin's docker image generation
 
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
