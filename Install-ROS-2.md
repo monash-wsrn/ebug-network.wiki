@@ -12,9 +12,9 @@ you should see the word `humble` on the terminal window.
 
 Install these additional ROS packages:
 ```
-         sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
-         sudo apt-get install ros-humble-robot-localization
-         sudo apt-get install ros-humble-usb-cam
-         sudo apt install python3-colcon-common-extensions
-         sudo apt-get install ros-humble-image-pipeline
+        sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
+        sudo apt-get install ros-humble-robot-localization
+        sudo apt-get install ros-humble-usb-cam
+        sudo apt install python3-colcon-common-extensions
+        sudo apt-get install ros-humble-image-pipeline
 ```
