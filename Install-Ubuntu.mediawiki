@@ -21,7 +21,7 @@ Kelvin has suggested a possible new solution: wicd curses. We will check this so
 ```
         sudo rpi-eeprom-update
 ```
-* Run
+* Run:
 ```
         sudo apt update
         sudo apt upgrade
