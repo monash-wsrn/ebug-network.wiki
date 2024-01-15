@@ -23,7 +23,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 ### Notes 
 * [[Some useful ROS commands]]
 * A list of [[ROS resources]]
-* Follow these [[recovery procedures]] first if you ever find your R-Pi or Linux PC behave weirdly (like complete disappearance of `wlan0`) before choosing to re-installing the complete OS. 
+* Follow these [[recovery procedures]] first if you ever find your R-Pi or Linux PC behave weirdly (like complete disappearance of `wlan0`) before choosing to re-installing the OS completely from scratch (perhaps we should keep a backup copy of the SD card of a working version of the OS). 
 
 ### Useful Links 
 (We use Github flavoured Markdown for our Wiki pages)
