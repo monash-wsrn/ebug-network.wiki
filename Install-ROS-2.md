@@ -1,4 +1,4 @@
-## Installing ROS2 on Raspberry Pi
+## Installing ROS 2 on Raspberry Pi or Linux PC
 
 Follow these links for the installation:
 1. https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html [^1]
