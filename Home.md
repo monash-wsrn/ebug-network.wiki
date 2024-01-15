@@ -7,6 +7,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 * Do the [[camera calibration]]
 * Follow this guide for [[aprilTag localization]]
 ### On the Linux PC 
+We assume that it is already running Ubuntu 22.04. 
 * Install these Python 3 packages: numpy, matplotlib, setuptools, opencv-python 
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
 * Install these ROS 2 packages:
