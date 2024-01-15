@@ -33,4 +33,4 @@ Reboot the system to see if the issue was resolved:
 sudo reboot
 ```
 
-Thanks: https://askubuntu.com/questions/859448/is-there-a-command-to-factory-reset-ubuntu
+Thanks to: https://askubuntu.com/questions/859448/is-there-a-command-to-factory-reset-ubuntu
