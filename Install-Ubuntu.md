@@ -21,7 +21,7 @@
 ```
 * Install the following packages:
 ```
-xxx
+        sudo apt install git
 ```
 
 
