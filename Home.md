@@ -4,7 +4,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 * [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 
-Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image): follow these [[docker image generation]] guidelines.
+Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image). Follow these [[docker image generation]] guidelines.
 
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
