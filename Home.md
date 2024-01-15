@@ -19,30 +19,14 @@ We use the Linux PC for [[camera calibration]] (not the R-Pi)
 * Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
 
 ## System Operation
-#### On R-Pi
-```
-        cd ros2_localization 
-        . install/setup.bash
-        ros2 launch src\localization\launch\raspi_nodes.launch.py
-```
-#### On Linux PC
-Open two terminal windows, on terminal 1:
-```
-        cd ros2_localization 
-        . install/setup.bash
-        ros2 launch src\localization\launch\remote_nodes.launch.py
-```
-On terminal 2:
+Here is the procedure for [[running the system]].
 
-```
-        ros2 run rviz2 rviz2
-```
-### Notes 
+## Notes 
 * [[Some useful ROS commands]]
 * A list of [[ROS resources]]
 * Follow these [[recovery procedures]] first if you ever find your R-Pi or Linux PC behave weirdly (like complete disappearance of `wlan0`) before choosing to re-installing the OS completely from scratch (perhaps we should keep a backup copy of the SD card of a working version of the OS). 
 
-### Useful Links 
+## Useful Links 
 (We use Github flavoured Markdown for our Wiki pages)
 * [GFM Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
