@@ -23,7 +23,7 @@
 ```
 xxx
 ```
-You are now ready for ROS installation.
+
 
 [^1]: Eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android devices, personal hotspot is configured to connect to mobile data `only` and to share WiFi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone).
 
