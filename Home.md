@@ -25,5 +25,5 @@ Here is the procedure for [[running the system]].
 ### Notes 
 * [[Some useful ROS commands]]
 * A list of [[ROS resources]]
-* Follow these [[recovery procedures]] first if you ever find your R-Pi or Linux PC behave weirdly (like complete disappearance of `wlan0`) before choosing to re-installing the OS completely from scratch (perhaps we should keep a backup copy of the SD card of a working version of the OS). 
+* Follow these [[recovery procedures]] first if you ever find your R-Pi or Linux PC behave weirdly (like a complete disappearance of `wlan0`) before choosing to re-installing the OS completely from scratch (perhaps we should keep a backup copy of the SD card of a working version of the OS). 
 
