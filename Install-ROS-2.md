@@ -16,5 +16,6 @@ Install these additional ROS packages:
         sudo apt-get install ros-humble-robot-localization
         sudo apt-get install ros-humble-usb-cam
         sudo apt install python3-colcon-common-extensions
+        sudo apt install ros-humble-rviz2
         sudo apt-get install ros-humble-image-pipeline
 ```
