@@ -1,6 +1,6 @@
 ## Hardware and Software Preparation 
 ### On Romi-Raspberry Pi Mobile Robot
-* [https://www.pololu.com/docs/0J68/4 Assemble the robot chassis] and attach the Raspberry Pi board
+* [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the Raspberry Pi board
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill) 
 * Do the [[camera calibration]]
