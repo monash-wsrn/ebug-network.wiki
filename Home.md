@@ -14,10 +14,10 @@ We assume that it is already running Ubuntu 22.04.
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
 
 ### Camera Calibration
-We use the Linux PC for [[camera calibration]] (not the R-Pi)
+We use the Linux PC for [[camera calibration]] (not the R-Pi). 
 
 ### AprilTag Localization 
-Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
+Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs)).
 
 ### System Operation
 Here is the procedure for [[running the system]].
