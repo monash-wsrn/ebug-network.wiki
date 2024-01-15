@@ -12,7 +12,7 @@
 
 [^2]: Kelvin has suggested a possible permanent solution: wicd curses. We will check this soon.
 
-== Configuring R-Pi ==
+## Configuring R-Pi
 
 * Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. 
 * Update the firmware of the raspi: 
