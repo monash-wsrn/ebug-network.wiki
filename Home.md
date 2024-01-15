@@ -13,7 +13,6 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 ```
          sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
          sudo apt-get install ros-humble-robot-localization
-         sudo apt install ros-humble-rviz2
          sudo apt-get install ros-humble-usb-cam
          sudo apt install python3-colcon-common-extensions
          sudo apt-get install ros-humble-image-pipeline
