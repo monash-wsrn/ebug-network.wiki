@@ -22,6 +22,7 @@
 * Install the following packages:
 ```
         sudo apt install git
+        sudo apt install docker.io
 ```
 
 
