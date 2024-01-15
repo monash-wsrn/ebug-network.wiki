@@ -16,7 +16,7 @@ We assume that it is already running Ubuntu 22.04.
 We use the Linux PC for [[camera calibration]] (not the R-Pi)
 
 ### AprilTag Localization 
-* Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
+Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
 
 ### System Operation
 Here is the procedure for [[running the system]].
