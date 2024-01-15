@@ -8,7 +8,16 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 ```
         sudo apt install git
 ``` 
-* [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill) 
+* [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
+* Install these ROS 2 packages:
+```
+         sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
+         sudo apt-get install ros-humble-robot-localization
+         sudo apt install ros-humble-rviz2
+         sudo apt-get install ros-humble-usb-cam
+         sudo apt install python3-colcon-common-extensions
+         sudo apt-get install ros-humble-image-pipeline
+``` 
 * Do the [[camera calibration]]
 * Follow this guide for [[aprilTag localization]]
 ### On the Linux PC 
