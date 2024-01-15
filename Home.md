@@ -8,7 +8,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 * Follow this guide for [[aprilTag localization]]
 ### On the Linux PC 
 * Install these python 3 packages: numpy, matplotlib, opencv-python 
-* Install ROS 2
+* [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
 * Install these ROS 2 packages:
 ```
          sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
