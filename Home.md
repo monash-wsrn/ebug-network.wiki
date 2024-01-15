@@ -8,6 +8,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 * Follow this guide for [[aprilTag localization]]
 ### On the Linux PC 
 
+You will install ROS and some Python 3 packages. 
 (to be continued)
 
 ### Notes 
