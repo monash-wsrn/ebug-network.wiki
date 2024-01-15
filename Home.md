@@ -7,11 +7,8 @@ Keep the R-Pi running, time to generate the docker image.
 
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
-* Install these packages:
-```
-        sudo apt install git
-``` 
-* Install these Python 3 packages: numpy, matplotlib, setuptools, opencv-python 
+* Install these packages: `git`
+* Install these Python 3 packages: `numpy`, `matplotlib`, `setuptools`, `opencv-python` 
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
 * Install the ROS 2 packages mentioned above, under the R-Pi title.
 * Install these additional ROS 2 packages 
