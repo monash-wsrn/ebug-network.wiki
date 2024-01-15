@@ -7,11 +7,6 @@
    4. Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager.
 2. Remove the SD card from the SD card reader and insert into your R-Pi, time for booting the R-Pi.
 
-
-[^1]: Eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android devices, personal hotspot is configured to connect to mobile data `only` and to share WiFi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone).
-
-[^2]: Kelvin has suggested a possible permanent solution: wicd curses. We will check this soon.
-
 ## Configuring R-Pi
 1. Login to the freshly booted R-Pi. Since we have installed the "server" version of Ubuntu, we will remotely login. Follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will work on this issue[^1][^2].  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
 * Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. 
@@ -27,6 +22,9 @@
 * Install the following packages !!!!add here!!!
 You are now ready for ROS installation.
 
+[^1]: Eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android devices, personal hotspot is configured to connect to mobile data `only` and to share WiFi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone).
+
+[^2]: Kelvin has suggested a possible permanent solution: wicd curses. We will check this soon.
 
 
 
