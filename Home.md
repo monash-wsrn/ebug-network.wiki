@@ -3,11 +3,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 ### On the Romi-Raspberry Pi Mobile Robot
 * [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
-* Install these packages:
-```
-        sudo apt install git
-``` 
-* Kelvin's docker image generation
+Keep the R-Pi running, time to generate the docker image.
 
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
