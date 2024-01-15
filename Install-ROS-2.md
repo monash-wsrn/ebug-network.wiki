@@ -10,4 +10,4 @@ To check whether ROS2 humble is installed properly, run:
 ```
 you should see the word `humble` on the terminal window. 
 
-[^1]: You only need to install `ros-base` with developer tools only, ROS GUI related software will not be used on the R-Pi.
+[^1]: On R-Pi, you only need to install `ros-base` with developer tools only, ROS GUI related software will not be used on the R-Pi.
