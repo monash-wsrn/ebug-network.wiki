@@ -27,14 +27,11 @@ We assume that it is already running Ubuntu 22.04.
 ``` 
 * Install these Python 3 packages: numpy, matplotlib, setuptools, opencv-python 
 * [[Install ROS 2]] robot operating system (current version: ROS 2 Humble Hawksbill)
-* Install these ROS 2 packages:
+* Install the ROS 2 packages mentioned above, under the R-Pi title
+* Install these additional ROS 2 packages 
 ```
-         sudo apt-get install ros-humble-tf2-tools ros-humble-tf-transformations
-         sudo apt-get install ros-humble-robot-localization
          sudo apt install ros-humble-rviz2
-         sudo apt-get install ros-humble-usb-cam
-         sudo apt install python3-colcon-common-extensions
-         sudo apt-get install ros-humble-image-pipeline
+
 ``` 
 (to be continued)
 
