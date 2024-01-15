@@ -17,7 +17,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
          sudo apt install python3-colcon-common-extensions
          sudo apt-get install ros-humble-image-pipeline
 ``` 
-* Follow this guide for [[aprilTag localization]]
+
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
 * Install these packages:
@@ -30,10 +30,10 @@ We assume that it is already running Ubuntu 22.04.
 * Install these additional ROS 2 packages 
 ```
          sudo apt install ros-humble-rviz2
-
 ``` 
 ## Camera Calibration
 * Do the [[camera calibration]]
+* Follow this guide for [[aprilTag localization]]
 
 ### Notes 
 * [[Some useful ROS commands]]
