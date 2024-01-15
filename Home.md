@@ -4,7 +4,7 @@ You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts a
 * [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 
-Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image).
+Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image): follow these [[docker image generation]] guidelines.
 
 ### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
@@ -27,6 +27,3 @@ We use the Linux PC for [[camera calibration]] (not the R-Pi)
 (We use Github flavoured Markdown for our Wiki pages)
 * [GFM Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-
-
-[I'm a reference-style link][Arbitrary case-insensitive reference text]
