@@ -33,7 +33,7 @@ We assume that it is already running Ubuntu 22.04.
 ``` 
 ## Camera Calibration
 * Do the [[camera calibration]]
-* Follow this guide for [[aprilTag localization]]
+* Follow this guide for [[aprilTag localization]] (Find the [pre-generated aprilTags her](https://github.com/AprilRobotics/apriltag-imgs))
 
 ### Notes 
 * [[Some useful ROS commands]]
