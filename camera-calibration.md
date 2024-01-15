@@ -37,3 +37,6 @@ ros2 run camera_calibration cameracalibrator --size 4x7 --square 0.05 --ros-args
 ## Important Notes: Remember to mark the usb end of the camera to indicate which camera corresponds to which .yaml file
 The ID of the usb port is as follow
 ![Alt text](resource/img/usb_port_id.jpg)
+
+## Notes
+* [[Camera operations and debugging]] (*Do we need this? Ahmet to check....*)
