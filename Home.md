@@ -31,8 +31,10 @@ We assume that it is already running Ubuntu 22.04.
 ```
          sudo apt install ros-humble-rviz2
 ``` 
-## Camera Calibration
-* Do the [[camera calibration]]
+## Camera calibration
+We use the Linux PC for [[camera calibration]] (not the R-Pi)
+
+## AprilTag localization 
 * Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
 
 ### Notes 
