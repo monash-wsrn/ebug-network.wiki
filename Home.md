@@ -1,12 +1,12 @@
 ## Hardware and Software Preparation 
 You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts and a Raspberry Pi 4 board (let's call it R-Pi for saving some keystrokes). 
-### On the Romi-Raspberry Pi Mobile Robot
+#### On the Romi-Raspberry Pi Mobile Robot
 * [ Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
 * [[Install Ubuntu]] operating system (current version: Ubuntu 22.04)
 
 Keep the R-Pi running, time to generate the docker image (ROS 2 packages will be in the docker image). Follow these [[docker image generation]] guidelines.
 
-### On the Linux PC 
+#### On the Linux PC 
 We assume that it is already running Ubuntu 22.04. 
 * Install these packages: `git`
 * Install these Python 3 packages: `numpy`, `matplotlib`, `setuptools`, `opencv-python` 
@@ -19,23 +19,23 @@ We use the Linux PC for [[camera calibration]] (not the R-Pi)
 * Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs))
 
 ## System Operation
-### On R-Pi
+#### On R-Pi
 ```
-cd ros2_localization 
-. install/setup.bash
- ros2 launch src\localization\launch\raspi_nodes.launch.py
+        cd ros2_localization 
+        . install/setup.bash
+        ros2 launch src\localization\launch\raspi_nodes.launch.py
 ```
-### On Linux PC
+#### On Linux PC
 Open two terminal windows, on terminal 1:
 ```
-cd ros2_localization 
-. install/setup.bash
- ros2 launch src\localization\launch\remote_nodes.launch.py
+        cd ros2_localization 
+        . install/setup.bash
+        ros2 launch src\localization\launch\remote_nodes.launch.py
 ```
 On terminal 2:
 
 ```
-ros2 run rviz2 rviz2
+        ros2 run rviz2 rviz2
 ```
 ### Notes 
 * [[Some useful ROS commands]]
