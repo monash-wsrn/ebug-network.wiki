@@ -16,7 +16,8 @@ We assume your control computer is a Linux machine running Ubuntu 22.04.
 * A list of [[ROS resources]]
 
 === Useful Links ===
-* [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting help pages]
-* [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki cheat sheet]
+(We use Github flavoured Markdown for our Wiki pages)
+* [GFM Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 
 
