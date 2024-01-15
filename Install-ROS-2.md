@@ -3,6 +3,7 @@
 Follow these links for the installation:
 1. https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html [^1]
 2. https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Configuring-ROS2-Environment.html
+
 To check whether ROS2 humble is installed properly, run:
 ```
         printenv ROS_DISTRO
