@@ -8,7 +8,7 @@
         cd ebug_network/ebug_ws/src/ebug
         sudo docker build . -t light_robot:1.0
 ```
-3. Run the docker image in a container:
+5. Run the docker image in a container:
 ```
         sudo docker run -it light_robot:1.0
 ```
