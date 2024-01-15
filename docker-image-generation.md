@@ -1,4 +1,5 @@
 ## Docker Image Generation on the R-Pi
+
 1. Clone Repository: 
 ```
         git clone https://github.com/monash-wsrn/ebug_network.git
@@ -8,8 +9,9 @@
         cd ebug_network/ebug_ws/src/ebug
         sudo docker build . -t light_robot:1.0
 ```
-5. Run the docker image in a container:
+3. Run the docker image in a container:
 ```
         sudo docker run -it light_robot:1.0
 ```
+
 To exit the docker container you can type `exit`.
