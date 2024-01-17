@@ -9,11 +9,12 @@
 
 ## Configuring the R-Pi
 1. Login to the freshly booted R-Pi. Since we have installed the "server" version of Ubuntu, we will remotely login. Follow the tutorial in this link: https://linuxconfig.org/ubuntu-20-04-connect-to-wifi-from-command-line (connecting to the R-Pi could be a little bit problematic. We will work on this issue[^1][^2].  It is recommended to connect to a mobile hotspot so that the IP address of R-Pi  can be obtained without connecting to a mouse, keyboard and screen.)
-2. Most probably, there will be lots of updates that have been accumulated since the OS image was created. So, do the following:\
+2. Most probably, there will be lots of updates that have been accumulated since the OS image was created. So, do the following:
 ```
         sudo apt update
         sudo apt upgrade
 ```
+
 2. Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. An example for changing the timezone to `Australia/Melbourne` is
 ```
         sudo timedatectl set-timezone Australia/Melbourne
