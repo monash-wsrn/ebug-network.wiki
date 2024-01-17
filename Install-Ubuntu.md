@@ -14,7 +14,7 @@
         sudo apt update
         sudo apt upgrade
     ```
-2. Make sure the R-Pi and your PC are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. An example for changing the timezone to `Australia/Melbourne` is
+2. Make sure the R-Pi and your PC are set to the same timezone and time (also make sure that they are synced), **a lot of pain** will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. An example for changing the timezone to `Australia/Melbourne` is
     ```
         sudo timedatectl set-timezone Australia/Melbourne
     ``` 
