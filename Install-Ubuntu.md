@@ -5,7 +5,6 @@
    2. Download Ubuntu 22.04 server image (the download page is [here](https://ubuntu.com/download/raspberry-pi)
    3. Imager "advanced options" help to setup wifi connection. if you set the hostname, username and password, and your WiFi router supports DHCP you can login to the R-Pi (from your PC) through `slogin XXX.local` command (`XXX` being the hostname).
    4. Connect the SD card reader to your PC, insert the SD card and write Ubuntu 22.04 Server onto the SD card by using the imager.
-
 2. Remove the SD card from the SD card reader and insert into your R-Pi, time for booting the R-Pi.
 
 ## Configuring the R-Pi
