@@ -44,12 +44,12 @@ Also, it is a good idea to synchronize the system clock with an ANTP server to k
 
 
 1. First item
-2. Second item
-3. Third item,. 
+1. Second item
+1. Third item,. 
 
 Some additional text or elements here.
 
-3. Fourth item
+1. Fourth item
 1. Fifth item
 
 
