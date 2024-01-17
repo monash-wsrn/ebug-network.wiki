@@ -14,7 +14,14 @@
         sudo apt update
         sudo apt upgrade
 ```
-2. Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. 
+2. Make sure the R-Pi and control computer are set to the same timezone and time (also make sure that they are synced), '''a lot of pain''' will be endured if this is not done properly. Check the timezones with the command `timedatectl` to convince yourself that they are the same. An example for changing the timezone to `Australia/Melbourne` is
+```
+        sudo timedatectl set-timezone Australia/Melbourne
+``` 
+Also, it is a good idea to synchronize the system clock with an ANTP server to keep it accurate:
+```
+        sudo timedatectl set-ntp true
+```
 * Update the firmware of the raspi: 
 ```
         sudo rpi-eeprom-update
