@@ -19,11 +19,6 @@
 ```
         sudo rpi-eeprom-update
 ```
-* Run:
-```
-        sudo apt update
-        sudo apt upgrade
-```
 * Install the following packages:
 ```
         sudo apt install git
