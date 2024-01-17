@@ -38,31 +38,3 @@ Also, it is a good idea to synchronize the system clock with an ANTP server to k
 [^1]: Eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android devices, personal hotspot is configured to connect to mobile data `only` and to share WiFi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone).
 
 [^2]: Kelvin has suggested a possible permanent solution: wicd curses. We will check this soon.
-
-
-
-
-
-1. First item
-
-1. Second item
-
-1. Third item,. 
-
-Some additional text or elements here.
-
-1. Fourth item
-
-1. Fifth item
-
-1. First item
-2. Second item
-3. Third item
-
-Some additional text or elements here.
-
-1. Fourth item
-1. Fifth item
-
-
-
