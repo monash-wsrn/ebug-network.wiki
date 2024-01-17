@@ -18,20 +18,19 @@
     ```
         sudo timedatectl set-timezone Australia/Melbourne
     ``` 
-    Also, it is a good idea to synchronize the system clock with an ANTP server to keep it accurate:
+    Also, it is a good idea to synchronize the system clock with an NTP server to keep it accurate:
     ```
         sudo timedatectl set-ntp true
     ```
 1. Update the firmware of the raspi: 
-```
+    ```
         sudo rpi-eeprom-update
-```
-* Install the following packages:
-```
+    ```
+1. Install the following packages:
+    ```
         sudo apt install git
         sudo apt install docker.io
-```
-
+    ```
 
 [^1]: Eduroam does not like ROS2 multicast, using home network/access point/ personal hotspot on mobile phone is a better idea. In some android devices, personal hotspot is configured to connect to mobile data `only` and to share WiFi connection, there is a WiFi bridge function instead (at least this is the case on Isaac's old Huawei phone).
 
