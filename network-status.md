@@ -1,5 +1,5 @@
-| Tables        | Are           | Cool  |
+| hostname      | Wlan MAC addr.| Eth MAC addr. | Location | Status
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ebug01        |  |  |
+| ebug02        | centered      |   $12 |
+| ebug03        | are neat      |    $1 |
