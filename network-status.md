@@ -1,5 +1,4 @@
-| hostname      | Wlan MAC addr.| Eth MAC addr. | Location | Status
-| ------------- |:-------------:| -----:|
-| ebug01        |  |  |
-| ebug02        | centered      |   $12 |
-| ebug03        | are neat      |    $1 |
+| hostname      | Wlan MAC addr.   | `eth0` MAC addr.   | Location     | Status      |
+| ------------- |:----------------:|:------------------:|:------------:|:-----------:|
+| ebug01        | d8:3a:dd:21:86:94| d8:3a:dd:21:86:92  | Ahmet's home | Operational |
+
