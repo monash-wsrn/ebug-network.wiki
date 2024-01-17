@@ -22,7 +22,7 @@
     ```
         sudo timedatectl set-ntp true
     ```
-1. Update the firmware of the raspi: 
+1. Update the firmware of the R-Pi: 
     ```
         sudo rpi-eeprom-update
     ```
