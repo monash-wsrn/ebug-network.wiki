@@ -20,7 +20,7 @@ We use the Linux PC for [[camera calibration]] (not the R-Pi).
 Follow this guide for [[aprilTag localization]] (Find the pre-generated aprilTags [here](https://github.com/AprilRobotics/apriltag-imgs)).
 
 ### System Operation
-Here is the procedure for [[running the system]].
+Here is the procedure for [[running the system]]. The [[network status]].
 
 ### Notes 
 * [[Some useful ROS commands]]
