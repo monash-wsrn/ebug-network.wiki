@@ -11,7 +11,8 @@ When you see the command prompt, type:
 ```
 (To exit the docker container you can type `exit`.)
 #### On Linux PC
-Open two terminal windows, on terminal 1:
+Open two terminal windows.
+On terminal 1:
 ```
         cd ros2_localization 
         . install/setup.bash
