@@ -3,6 +3,7 @@ Run the docker image in a container:
 ```
         sudo docker run -it light_robot:1.0
 ```
+When you see the command prompt, type:
 ```
         cd ros2_localization 
         . install/setup.bash
