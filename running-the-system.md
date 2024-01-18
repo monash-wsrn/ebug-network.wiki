@@ -1,4 +1,9 @@
 #### On R-Pi
+Run the docker image in a container:
+```
+        sudo docker run -it light_robot:1.0
+```
+(To exit the docker container you can type `exit`.)
 ```
         cd ros2_localization 
         . install/setup.bash
