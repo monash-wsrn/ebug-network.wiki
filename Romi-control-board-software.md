@@ -1,3 +1,9 @@
+### Programming the Romi 32U4 Board 
+You will need a Linux (Ubuntu 22.04) PC (or laptop) as well as your Romi parts and a Raspberry Pi 4 board (let's call it R-Pi for saving some keystrokes). 
+##### On the Romi-Raspberry Pi Mobile Robot
+* [Assemble the robot chassis](https://www.pololu.com/docs/0J68/4) and attach the R-Pi.
+* Install the [[Romi control board software]].
+* [[Install Ubuntu]] operating system (current version: Ubuntu 22.04).
 
 
 
