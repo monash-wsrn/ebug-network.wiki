@@ -1,5 +1,5 @@
 ### Programming the Romi 32U4 Board 
-Romi 32U4 control board has an Atmel processor that can be programmed with Arduino IDE. So, to use the Arduino IDE, install the following arduino packages:
+Romi 32U4 control board has an Atmel processor that can be programmed with Arduino IDE. So, to use the Arduino IDE, install the following packages:
 `arduino`, `arduino-builder`, `arduino-core-avr`, and `arduino-ctags`.	Check [Chapter 5: Programming the Romi 32U4 Control Board of Romi User Guide](https://www.pololu.com/docs/0J69/5) to learn more. 
  
 **to be continued!**
